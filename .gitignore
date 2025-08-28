@@ -1,0 +1,5 @@
+# Con este archivo podemos ignorar todos archivos inlcuidos aqui
+# es decir que estos archivos no se publicaran en el repositorio
+
+.env
+node_modules/
